@@ -1,6 +1,6 @@
 # PillarStar 星柱 — True Solar Time BaZi, Zi Wei Dou Shu & Open MCP Hub
 
-> Updated `2026-12-31 (UTC+8)` · Today's Solar Day Pillar: **己卯日** · Live Platform: **[pillarstar.app](https://pillarstar.app/)**
+> Updated `2027-01-01 (UTC+8)` · Today's Solar Day Pillar: **庚辰日** · Live Platform: **[pillarstar.app](https://pillarstar.app/)**
 
 **PillarStar** builds deterministic astronomical True Solar Time Four Pillars (BaZi), Zi Wei Dou Shu (三合 / 中州 / 欽天四化), and Western Natal Astrology tools grounded in **17 pre-modern public-domain classics** — plus the open-source **`@pillarstar/bazi-mcp`** server for Claude, Cursor, and Cline.
 
